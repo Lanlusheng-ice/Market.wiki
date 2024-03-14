@@ -2,7 +2,7 @@
 
 ## 2.数据库设计文档
 [图片]
-![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/01.png)
+![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/git图片_zyj/下载.png)
 [图片]
 ![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/01.png)
 ## 3.前后端代码的重构
