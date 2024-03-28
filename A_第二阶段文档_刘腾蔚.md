@@ -1,4 +1,4 @@
-## 本阶段任务图：（完成情况 9个任务完成6个，部分完成2个，全部完成1个）
+## 本阶段任务图：（完成情况 9个任务完成6个，部分完成2个，未开始1个）
 ![image](https://github.com/Lanlusheng-ice/Market/assets/144977874/711c4644-7ab0-4a6e-a483-202cfab64a25)
 ## 测试用例的录入————对应禅道任务1测试用例录入
 ![image](https://github.com/Lanlusheng-ice/Market/assets/144977874/4cddf102-f0bd-4812-acb9-f4e41cb7de66)
