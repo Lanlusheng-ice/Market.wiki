@@ -9,4 +9,6 @@
 [展示购物车接口测试]
 ![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/git图片_zyj/展示购物车.png)
 ### 加入购物车
-![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/git图片_zyj/展示购物车.png)
+![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/git图片_zyj/后端02.png)
+
+![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/git图片_zyj/后端002.png)
