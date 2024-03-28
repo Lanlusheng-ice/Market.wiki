@@ -7,11 +7,10 @@
 ![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/71.png)<br>
 ![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/72.png)<br>
 ![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/73.png)<br>
-### 1.2.重构展示单个商品功能<br>
+### 1.2.完成重构搜索功能<br>
 将原本前端的前端数据搜索转换为调用后端数据库内容搜索<br>
 ![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/74.png)<br>
-### 1.3.完成重构搜索功能<br>
-对前端接收的搜索功能进行完善<br>
+### 1.3.重构展示单个商品功能<br>
 ### 1.4.重构修改商品价格功能<br>
 ## 2.整合已上传代码<br>
 
