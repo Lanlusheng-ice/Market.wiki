@@ -5,7 +5,7 @@
 买家创建包含多个商品的订单并上传订单
 ![图片](https://github.com/Lanlusheng-ice/Market/assets/144977874/1e180f4f-5398-48f7-a3de-632f43ac7f1b)
 
-User0rderHistory:该后端缺失
+User0rderHistory:该后端对应接口缺失（写漏了）
 ![图片](https://github.com/Lanlusheng-ice/Market/assets/144977874/0122d677-1bd3-4da3-bf56-0c8729eaa931)
 ![图片](https://github.com/Lanlusheng-ice/Market/assets/144977874/72c611ba-9dfd-4c74-ab23-ae5814d73a7c)
 
