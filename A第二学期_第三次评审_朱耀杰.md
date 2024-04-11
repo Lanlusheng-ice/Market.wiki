@@ -13,7 +13,7 @@
 ![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/git图片_zyj/取消收藏01.png)
 # 2.整合后的功能错误调试
 # 3.特色功能后端的开发_上传猫咪信息后端功能接口
-![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/git图片_zyj/上传猫咪00.png)
+![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/git图片_zyj/上传猫咪信息00.png)
 ![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/git图片_zyj/上传猫咪01.png)
 ![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/git图片_zyj/上传猫咪02.png)
-![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/git图片_zyj/上传猫咪接口post测试.png)
+![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/git图片_zyj/上传猫咪信息post测试.png)
