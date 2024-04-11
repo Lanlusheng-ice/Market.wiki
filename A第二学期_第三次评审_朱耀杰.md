@@ -12,4 +12,4 @@
 ## 取消收藏
 ![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/git图片_zyj/取消收藏01.png)
 # 2.整合后的功能错误调试
-# 3.特色功能后端的开发_修改猫咪信息接口，写了但是还没用postmen测过
+# 3.特色功能后端的开发_上传猫咪信息后端功能接口
