@@ -5,3 +5,6 @@
 
 
 # 物流管理后端的修改，按step递增获取相应的location！
+![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/zyj/物流管理01.png)
+![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/zyj/物流管理02.png)
+![](https://raw.githubusercontent.com/Eci-ice/Market/master/image/zyj/git上传02.png)
